@@ -7,6 +7,8 @@ The main purpose is to try out some ideas and improvements.
 _be aware that this is not the roadmap of the "official" mod, but topics I want concentrate on_
 
 * Implement Pathfinding Constraints
+* Implement Route weights
+* Advanced route creation tools
 
 ## Details
 
@@ -23,4 +25,7 @@ First approach is to extend the options for MapMarkers in the `AutoDrive_config.
 </mm3>
 ```
 Later this should be way more configurable then just "block everything from passing".
+
+### Advanced route creation tools
+
 
